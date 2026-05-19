@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GalaxyTop — Top Up Game Terbaik Indonesia</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="glow-blob blob-1"></div>
+<div class="glow-blob blob-2"></div>
+<div class="glow-blob blob-3"></div>
+
+<!-- SIDEBAR OVERLAY -->
+<div class="sidebar-overlay" id="sidebar-overlay" onclick="closeSidebar()"></div>
+
+<!-- SIDEBAR - UPGRADED -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="nav-logo">Galaxy<span>Top</span></div>
+    <button class="sidebar-close" onclick="closeSidebar()">✕</button>
+  </div>
+
+  <div class="sidebar-user">
+    <div class="sidebar-avatar">🎮</div>
+    <div>
+      <div class="sidebar-user-name">Halo, Gamer!</div>
+      <div class="sidebar-user-sub">Masuk untuk promo & cashback eksklusif</div>
+    </div>
+  </div>
+
+  <div class="sidebar-auth-btns">
+    <button class="btn-ghost sidebar-btn" onclick="alert('Fitur login segera hadir!'); closeSidebar()">Masuk</button>
+    <button class="btn-primary sidebar-btn" onclick="alert('Fitur daftar segera hadir!'); closeSidebar()">Daftar Gratis</button>
+  </div>
+
+  <!-- Stats Strip -->
+  <div class="sidebar-stats">
+    <div class="sidebar-stat">
+      <div class="sidebar-stat-num">3.2M</div>
+      <div class="sidebar-stat-label">Pengguna</div>
+    </div>
+    <div class="sidebar-stat">
+      <div class="sidebar-stat-num">50+</div>
+      <div class="sidebar-stat-label">Game</div>
+    </div>
+    <div class="sidebar-stat">
+      <div class="sidebar-stat-num">&lt;5s</div>
+      <div class="sidebar-stat-label">Proses</div>
+    </div>
+  </div>
+
+  <!-- Quick Actions -->
+  <div class="sidebar-nav-label">Aksi Cepat</div>
+  <div class="sidebar-quick-actions">
+    <a class="sidebar-qa" href="#games" onclick="closeSidebar()">
+      <div class="sidebar-qa-icon">⚡</div>
+      <div class="sidebar-qa-label">Top Up Sekarang</div>
+    </a>
+    <a class="sidebar-qa" href="#cek-pesanan" onclick="closeSidebar()">
+      <div class="sidebar-qa-icon">📋</div>
+      <div class="sidebar-qa-label">Cek Pesanan</div>
+    </a>
+    <a class="sidebar-qa" href="#promo" onclick="closeSidebar()">
+      <div class="sidebar-qa-icon">🎁</div>
+      <div class="sidebar-qa-label">Promo Hari Ini</div>
+    </a>
+    <a class="sidebar-qa" href="#" onclick="alert('Fitur segera hadir!'); closeSidebar()">
+      <div class="sidebar-qa-icon">💬</div>
+      <div class="sidebar-qa-label">Live Chat CS</div>
+    </a>
+  </div>
+
+  <!-- Nav -->
+  <div class="sidebar-nav-label">Navigasi</div>
+  <nav class="sidebar-nav">
+    <a href="#games" class="sidebar-link active" onclick="closeSidebar()">
+      <div class="sidebar-link-icon">🎮</div> Semua Game
+      <span class="sidebar-link-badge green">50+</span>
+    </a>
+    <a href="#promo" class="sidebar-link" onclick="closeSidebar()">
+      <div class="sidebar-link-icon">🎉</div> Promo & Diskon
+      <span class="sidebar-link-badge">HOT</span>
+    </a>
+    <a href="#payment" class="sidebar-link" onclick="closeSidebar()">
+      <div class="sidebar-link-icon">💳</div> Metode Pembayaran
+    </a>
+    <a href="#about" class="sidebar-link" onclick="closeSidebar()">
+      <div class="sidebar-link-icon">⚡</div> Kenapa GalaxyTop?
+    </a>
+    <a href="#faq-section" class="sidebar-link" onclick="closeSidebar()">
+      <div class="sidebar-link-icon">❓</div> FAQ
+    </a>
+    <a href="#" class="sidebar-link" onclick="alert('WhatsApp CS: 0812-3456-7890'); closeSidebar()">
+      <div class="sidebar-link-icon">📞</div> Hubungi CS 24/7
+    </a>
+  </nav>
+
+  <!-- Promo Badge -->
+  <div class="sidebar-promo-badge">
+    <div class="sidebar-promo-label">🔥 Promo Aktif Sekarang</div>
+    <div class="sidebar-promo-code">GALAXY10</div>
+    <div class="sidebar-promo-desc">Cashback 10% semua top up via E-Wallet</div>
+    <button class="sidebar-copy-btn" onclick="navigator.clipboard.writeText('GALAXY10').then(()=>alert('Kode promo disalin! ✅'))">📋 Salin Kode Promo</button>
+  </div>
+
+  <div class="sidebar-footer">
+    <div class="sidebar-footer-text">© 2025 GalaxyTop</div>
+    <div class="sidebar-socials">
+      <a href="#" class="sidebar-social">📘</a>
+      <a href="#" class="sidebar-social">📷</a>
+      <a href="#" class="sidebar-social">🐦</a>
+    </div>
+  </div>
+</aside>
+
+<!-- NAV -->
+<nav>
+  <button class="hamburger" id="hamburger-btn" onclick="openSidebar()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-logo">Galaxy<span>Top</span></div>
+  <ul class="nav-links">
+    <li><a href="#games">Games</a></li>
+    <li><a href="#payment">Pembayaran</a></li>
+    <li><a href="#promo">Promo</a></li>
+    <li><a href="#about">Tentang Kami</a></li>
+    <li><a href="#faq-section">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="btn-ghost" onclick="alert('Fitur login segera hadir!')">Masuk</button>
+    <button class="btn-primary" onclick="alert('Fitur daftar segera hadir!')">Daftar</button>
+  </div>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker-wrap" style="margin-top: 64px;">
+  <div class="ticker" id="ticker">
+    <div class="ticker-item"><span class="dot"></span>dani dari Surabaya baru top up 1000 Diamonds Mobile Legends</div>
+    <div class="ticker-item"><span class="dot"></span>Sari dari Jakarta baru top up 100 UC PUBG Mobile</div>
+    <div class="ticker-item"><span class="dot"></span>Andi dari Bandung baru top up Valorant Points 700 VP</div>
+    <div class="ticker-item"><span class="dot"></span>Rizky dari Medan baru top up 500 Crystals Free Fire</div>
+    <div class="ticker-item"><span class="dot"></span>Dewi dari Bali baru top up Genshin Impact 980 Genesis Crystals</div>
+    <div class="ticker-item"><span class="dot"></span>Fajar dari Makassar baru top up Roblox 800 Robux</div>
+    <div class="ticker-item"><span class="dot"></span>Budi dari Surabaya baru top up 1000 Diamonds Mobile Legends</div>
+    <div class="ticker-item"><span class="dot"></span>Sari dari Jakarta baru top up 100 UC PUBG Mobile</div>
+    <div class="ticker-item"><span class="dot"></span>Andi dari Bandung baru top up Valorant Points 700 VP</div>
+    <div class="ticker-item"><span class="dot"></span>Rizky dari Medan baru top up 500 Crystals Free Fire</div>
+    <div class="ticker-item"><span class="dot"></span>Dewi dari Bali baru top up Genshin Impact 980 Genesis Crystals</div>
+    <div class="ticker-item"><span class="dot"></span>Fajar dari Makassar baru top up Roblox 800 Robux</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge fade-up">⭐ Platform Top Up Game #1 di Indonesia</div>
+  <h1 class="fade-up">Top Up Game Favoritmu <br><span class="grad">Cepat, Aman & Murah</span></h1>
+  <p class="fade-up">Isi ulang diamond, coin, dan mata uang in-game dengan harga terbaik. Proses otomatis, 24/7 siap melayani. Lebih dari 50 game tersedia!</p>
+  <div class="hero-cta fade-up">
+    <button class="btn-hero btn-hero-primary" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">⚡ Mulai Top Up Sekarang</button>
+    <button class="btn-hero btn-hero-ghost" onclick="document.getElementById('promo').scrollIntoView({behavior:'smooth'})">🎁 Lihat Promo Hari Ini</button>
+  </div>
+  <div class="stats-row fade-up">
+    <div class="stat">
+      <div class="stat-num">3.2M+</div>
+      <div class="stat-label">Pengguna Aktif</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">50+</div>
+      <div class="stat-label">Game Tersedia</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">99.9%</div>
+      <div class="stat-label">Uptime Server</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">&lt;5 Detik</div>
+      <div class="stat-label">Rata-rata Proses</div>
+    </div>
+  </div>
+</div>
+
+<!-- PROMO BANNER -->
+<section id="promo">
+  <div class="promo-banner">
+    <div>
+      <div class="promo-text">🎉 Promo Hari Ini — Cashback 10% semua Top Up!</div>
+      <div class="promo-sub">Berlaku untuk pembayaran via GoPay, OVO, Dana & ShopeePay. Min. transaksi Rp 50.000</div>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.5rem;">
+      <div class="promo-code" onclick="navigator.clipboard.writeText('GALAXY10').then(()=>alert('Kode disalin! ✅'))">GALAXY10 📋</div>
+      <div style="font-size: 0.75rem; color: var(--text3);" id="promo-countdown-display">⏳ Berakhir dalam 11:47:22</div>
+    </div>
+  </div>
+</section>
+
+<!-- GAMES SECTION -->
+<section id="games">
+  <div class="section-head">
+    <div>
+      <div class="section-title">Game <span>Populer</span></div>
+      <div style="font-size: 0.82rem; color: var(--text3); margin-top: 4px;">Pilih game, masukkan ID, pilih nominal — selesai dalam detik!</div>
+    </div>
+    <a class="see-all">Semua Game →</a>
+  </div>
+
+  <div class="cat-tabs">
+    <button class="cat-tab active" onclick="filterGames('all', this)">🎮 Semua</button>
+    <button class="cat-tab" onclick="filterGames('moba', this)">⚔️ MOBA</button>
+    <button class="cat-tab" onclick="filterGames('fps', this)">🔫 FPS / BR</button>
+    <button class="cat-tab" onclick="filterGames('rpg', this)">🐉 RPG / Gacha</button>
+    <button class="cat-tab" onclick="filterGames('casual', this)">🎲 Casual</button>
+    <button class="cat-tab" onclick="filterGames('pc', this)">💻 PC / Steam</button>
+  </div>
+
+  <div class="games-grid" id="games-grid"></div>
+</section>
+
+<!-- ORDER CHECK -->
+<section id="cek-pesanan">
+  <div class="section-head">
+    <div>
+      <div class="section-title">Cek <span>Pesanan</span></div>
+      <div style="font-size: 0.82rem; color: var(--text3); margin-top: 4px;">Lihat riwayat dan status pesanan kamu</div>
+    </div>
+  </div>
+  <div id="order-history-container">
+    <div class="empty-state" id="empty-orders">
+      <div class="empty-icon">📋</div>
+      <div class="empty-title">Belum Ada Pesanan</div>
+      <div class="empty-desc">Pesanan kamu akan muncul di sini setelah melakukan top up.</div>
+      <button class="btn-primary" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})" style="margin-top: 1.25rem;">⚡ Mulai Top Up</button>
+    </div>
+    <div id="orders-list" style="display:none;"></div>
+  </div>
+</section>
+
+<!-- ==========================================
+     PAYMENT GATEWAY - TERSTRUKTUR & LENGKAP
+     ========================================== -->
+<section id="payment">
+  <div class="section-head">
+    <div>
+      <div class="section-title">Metode <span>Pembayaran</span></div>
+      <div style="font-size: 0.82rem; color: var(--text3); margin-top: 4px;">18+ metode pembayaran tersedia — pilih yang paling nyaman</div>
+    </div>
+  </div>
+
+  <div class="payment-gateway-wrapper">
+
+    <!-- Gateway Hero Bar -->
+    <div class="pg-hero">
+      <div class="pg-hero-icon">🔒</div>
+      <div class="pg-hero-text">
+        <h3>Pembayaran Aman & Terenkripsi</h3>
+        <p>Semua transaksi dilindungi enkripsi SSL 256-bit. Didukung Midtrans & Xendit sebagai payment gateway resmi.</p>
+      </div>
+      <div class="pg-trust-badges">
+        <div class="pg-trust-badge">🔒 SSL 256-bit</div>
+        <div class="pg-trust-badge">✅ Midtrans Verified</div>
+        <div class="pg-trust-badge">⚡ Proses Instan</div>
+        <div class="pg-trust-badge">🏦 Bank Indonesia Licensed</div>
+      </div>
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="pg-categories" id="pg-cat-tabs">
+      <button class="pg-cat-tab active" onclick="switchPgTab('ewallet', this)">
+        📱 E-Wallet <span class="pg-cat-count">6</span>
+      </button>
+      <button class="pg-cat-tab" onclick="switchPgTab('bank', this)">
+        🏦 Transfer Bank <span class="pg-cat-count">7</span>
+      </button>
+      <button class="pg-cat-tab" onclick="switchPgTab('va', this)">
+        🏧 Virtual Account <span class="pg-cat-count">6</span>
+      </button>
+      <button class="pg-cat-tab" onclick="switchPgTab('minimarket', this)">
+        🏪 Minimarket <span class="pg-cat-count">2</span>
+      </button>
+      <button class="pg-cat-tab" onclick="switchPgTab('qris', this)">
+        📷 QRIS
+      </button>
+      <button class="pg-cat-tab" onclick="switchPgTab('pulsa', this)">
+        📡 Pulsa / Operator <span class="pg-cat-count">4</span>
+      </button>
+    </div>
+
+    <!-- PANEL: E-Wallet -->
+    <div class="pg-panel active" id="pg-panel-ewallet">
+      <div class="pg-group">
+        <div class="pg-group-title">E-Wallet Populer</div>
+        <div class="pg-methods">
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background: linear-gradient(135deg,#00AED6,#00D0C0);">💚</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">GoPay</div>
+              <div class="pg-method-sub">Proses &lt; 1 detik</div>
+            </div>
+            <div class="pg-method-tag popular">Populer</div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background: linear-gradient(135deg,#4C3494,#7B5EA7);">💜</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">OVO</div>
+              <div class="pg-method-sub">Proses &lt; 1 detik</div>
+            </div>
+            <div class="pg-method-tag popular">Populer</div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background: linear-gradient(135deg,#118EEA,#67C6F7);">🔵</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">Dana</div>
+              <div class="pg-method-sub">Proses &lt; 1 detik</div>
+            </div>
+            <div class="pg-method-tag popular">Populer</div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background: linear-gradient(135deg,#EE4D2D,#FF7337);">🧡</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">ShopeePay</div>
+              <div class="pg-method-sub">Proses &lt; 1 detik</div>
+            </div>
+            <div class="pg-method-tag">Cashback 10%</div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background: linear-gradient(135deg,#E62129,#F78B1A);">🔴</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">LinkAja</div>
+              <div class="pg-method-sub">Proses &lt; 2 detik</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background: linear-gradient(135deg,#0080B0,#00A8D4);">🌊</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">AstraPay</div>
+              <div class="pg-method-sub">Proses &lt; 2 detik</div>
+            </div>
+            <div class="pg-method-tag new">Baru</div>
+          </div>
+        </div>
+      </div>
+      <div style="background: rgba(16,185,129,0.06); border: 1px solid rgba(16,185,129,0.2); border-radius: 12px; padding: 1rem 1.25rem; font-size: 0.82rem; color: var(--green2);">
+        ✓ Pembayaran via e-wallet bisa mendapat cashback 10% dengan kode promo <strong>GALAXY10</strong>. Min. transaksi Rp 50.000.
+      </div>
+    </div>
+
+    <!-- PANEL: Bank Transfer -->
+    <div class="pg-panel" id="pg-panel-bank">
+      <div class="pg-group">
+        <div class="pg-group-title">Transfer Bank Langsung</div>
+        <div class="pg-methods-wide">
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#0060A8,#004B9A);">🔵</div>
+            <div class="pg-method-wide-info">
+              <h4>Bank BCA</h4>
+              <p>No. Rek: 1234-5678-90 • a/n GalaxyTop</p>
+            </div>
+          </div>
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#003F87,#FFCC00);">🟡</div>
+            <div class="pg-method-wide-info">
+              <h4>Bank Mandiri</h4>
+              <p>No. Rek: 1020-3456-7890 • a/n GalaxyTop</p>
+            </div>
+          </div>
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#F58221,#CC4E00);">🟠</div>
+            <div class="pg-method-wide-info">
+              <h4>Bank BNI</h4>
+              <p>No. Rek: 0987-6543-21 • a/n GalaxyTop</p>
+            </div>
+          </div>
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#004D9A,#00A0C6);">🟦</div>
+            <div class="pg-method-wide-info">
+              <h4>Bank BRI</h4>
+              <p>No. Rek: 0521-0100-1234-567 • a/n GalaxyTop</p>
+            </div>
+          </div>
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#00A082,#007A62);">🟢</div>
+            <div class="pg-method-wide-info">
+              <h4>Bank BSI</h4>
+              <p>No. Rek: 7654-3210-98 • a/n GalaxyTop</p>
+            </div>
+          </div>
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#7B2D8B,#9B59B6);">🟣</div>
+            <div class="pg-method-wide-info">
+              <h4>CIMB Niaga</h4>
+              <p>No. Rek: 5000-3456-7890 • a/n GalaxyTop</p>
+            </div>
+          </div>
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#D01012,#A00C0E);">🔴</div>
+            <div class="pg-method-wide-info">
+              <h4>Bank Permata</h4>
+              <p>No. Rek: 8765-4321-09 • a/n GalaxyTop</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="background: rgba(56,189,248,0.06); border: 1px solid rgba(56,189,248,0.2); border-radius: 12px; padding: 1rem 1.25rem; font-size: 0.82rem; color: var(--accent3);">
+        ℹ️ Transfer bank diverifikasi otomatis dalam 1–5 menit. Pastikan nominal transfer TEPAT sesuai tagihan agar proses lebih cepat.
+      </div>
+    </div>
+
+    <!-- PANEL: Virtual Account -->
+    <div class="pg-panel" id="pg-panel-va">
+      <div class="pg-group">
+        <div class="pg-group-title">Bayar via Virtual Account (VA)</div>
+        <div class="pg-methods">
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#0060A8,#004B9A);">🔵</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">VA BCA</div>
+              <div class="pg-method-sub">Nomor VA unik</div>
+            </div>
+            <div class="pg-method-tag popular">Populer</div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#003F87,#FFCC00);">🟡</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">VA Mandiri</div>
+              <div class="pg-method-sub">Nomor VA unik</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#F58221,#CC4E00);">🟠</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">VA BNI</div>
+              <div class="pg-method-sub">Nomor VA unik</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#004D9A,#00A0C6);">🟦</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">VA BRI</div>
+              <div class="pg-method-sub">Nomor VA unik</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#00A082,#007A62);">🟢</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">VA BSI</div>
+              <div class="pg-method-sub">Nomor VA unik</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#7B2D8B,#9B59B6);">🟣</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">VA CIMB</div>
+              <div class="pg-method-sub">Nomor VA unik</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="background: rgba(108,71,255,0.06); border: 1px solid rgba(108,71,255,0.2); border-radius: 12px; padding: 1rem 1.25rem; font-size: 0.82rem; color: var(--accent2);">
+        💡 Nomor Virtual Account dibuat otomatis saat checkout. VA berlaku selama <strong>24 jam</strong>. Bayar sesuai nominal yang tertera.
+      </div>
+    </div>
+
+    <!-- PANEL: Minimarket -->
+    <div class="pg-panel" id="pg-panel-minimarket">
+      <div class="pg-group">
+        <div class="pg-group-title">Bayar di Minimarket Terdekat</div>
+        <div class="pg-methods-wide">
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#E31837,#C11230);">🏪</div>
+            <div class="pg-method-wide-info">
+              <h4>Indomaret</h4>
+              <p>Bayar di kasir dengan kode bayar</p>
+            </div>
+          </div>
+          <div class="pg-method-wide">
+            <div class="pg-method-wide-icon" style="background:linear-gradient(135deg,#E31837,#A01010);">🛒</div>
+            <div class="pg-method-wide-info">
+              <h4>Alfamart</h4>
+              <p>Bayar di kasir dengan kode bayar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top: 1.5rem;">
+        <div class="pg-group-title">Cara Bayar di Minimarket</div>
+        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 28px; height: 28px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: white; flex-shrink: 0;">1</div>
+            <div style="font-size: 0.85rem; color: var(--text2);">Pilih metode Indomaret / Alfamart saat checkout & dapatkan <strong style="color: var(--text);">Kode Bayar</strong></div>
+          </div>
+          <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 28px; height: 28px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: white; flex-shrink: 0;">2</div>
+            <div style="font-size: 0.85rem; color: var(--text2);">Kunjungi minimarket terdekat & tunjukkan <strong style="color: var(--text);">Kode Bayar</strong> ke kasir</div>
+          </div>
+          <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.25rem; display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 28px; height: 28px; border-radius: 50%; background: var(--green); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; color: white; flex-shrink: 0;">3</div>
+            <div style="font-size: 0.85rem; color: var(--text2);">Bayar & top up masuk otomatis dalam <strong style="color: var(--green2);">1–5 menit</strong> setelah konfirmasi kasir</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL: QRIS -->
+    <div class="pg-panel" id="pg-panel-qris">
+      <div class="pg-qris-card">
+        <div class="pg-qris-icon">📷</div>
+        <div class="pg-qris-info">
+          <h4>QRIS — Scan & Bayar Instan</h4>
+          <p>Bayar dengan scan QR code menggunakan aplikasi e-wallet apapun. GoPay, OVO, Dana, ShopeePay, hingga m-banking yang mendukung QRIS. Maksimal transaksi Rp 10.000.000 per hari.</p>
+        </div>
+        <div class="pg-qris-badge">Universal</div>
+      </div>
+      <div class="pg-group">
+        <div class="pg-group-title">Aplikasi yang Mendukung QRIS</div>
+        <div class="pg-methods">
+          <div class="pg-method-card">
+            <div class="pg-method-icon">💚</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">GoPay</div>
+              <div class="pg-method-sub">Scan via GoJek</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon">💜</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">OVO</div>
+              <div class="pg-method-sub">Scan via OVO App</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon">🔵</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">Dana</div>
+              <div class="pg-method-sub">Scan via Dana App</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon">🧡</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">ShopeePay</div>
+              <div class="pg-method-sub">Scan via Shopee</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon">🏦</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">M-Banking</div>
+              <div class="pg-method-sub">BCA, BNI, BRI, dll</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon">🔴</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">LinkAja</div>
+              <div class="pg-method-sub">Scan via LinkAja</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL: Pulsa -->
+    <div class="pg-panel" id="pg-panel-pulsa">
+      <div class="pg-group">
+        <div class="pg-group-title">Operator Selular Indonesia</div>
+        <div class="pg-methods">
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#E31837,#C11230);">📡</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">Telkomsel</div>
+              <div class="pg-method-sub">Simpati / AS / By.U</div>
+            </div>
+            <div class="pg-method-tag popular">Populer</div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#0080C8,#005EA0);">📶</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">XL / Axis</div>
+              <div class="pg-method-sub">XL & Axis</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#FFCC00,#F5A800);">⚡</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">Indosat</div>
+              <div class="pg-method-sub">IM3 / Ooredoo</div>
+            </div>
+          </div>
+          <div class="pg-method-card">
+            <div class="pg-method-icon" style="background:linear-gradient(135deg,#00A859,#007A40);">🌿</div>
+            <div class="pg-method-info">
+              <div class="pg-method-name">Tri</div>
+              <div class="pg-method-sub">Hutchison 3</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="background: rgba(249,115,22,0.06); border: 1px solid rgba(249,115,22,0.2); border-radius: 12px; padding: 1rem 1.25rem; font-size: 0.82rem; color: var(--orange);">
+        ⚠️ Pembayaran via pulsa dikenakan biaya admin Rp 2.000–Rp 5.000. Pastikan saldo pulsa mencukupi sebelum checkout.
+      </div>
+    </div>
+
+    <!-- Info Strip -->
+    <div class="pg-info-strip">
+      <div class="pg-info-item"><span>🔒</span><span>Enkripsi SSL 256-bit</span></div>
+      <div class="pg-info-item"><span>⚡</span><span>Proses otomatis 24/7</span></div>
+      <div class="pg-info-item"><span>↩️</span><span>Refund jika gagal</span></div>
+      <div class="pg-info-item"><span>💬</span><span>CS siap bantu via WhatsApp</span></div>
+      <div class="pg-info-item"><span>🏆</span><span>Trusted by 3.2M+ users</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="about">
+  <div class="section-head">
+    <div class="section-title">Kenapa <span>GalaxyTop?</span></div>
+  </div>
+  <div class="features-grid">
+    <div class="feat-card fade-up">
+      <span class="feat-icon">⚡</span>
+      <div class="feat-title">Proses Instan</div>
+      <div class="feat-desc">Diamond, UC, dan item in-game masuk ke akun kamu dalam hitungan detik setelah pembayaran dikonfirmasi.</div>
+    </div>
+    <div class="feat-card fade-up">
+      <span class="feat-icon">🔒</span>
+      <div class="feat-title">Aman & Terpercaya</div>
+      <div class="feat-desc">Seluruh transaksi dienkripsi SSL 256-bit. Kami adalah reseller resmi yang bermitra langsung dengan developer game.</div>
+    </div>
+    <div class="feat-card fade-up">
+      <span class="feat-icon">💰</span>
+      <div class="feat-title">Harga Termurah</div>
+      <div class="feat-desc">Bandingkan harga kami dengan platform lain. Dijamin lebih murah atau kami kembalikan selisihnya!</div>
+    </div>
+    <div class="feat-card fade-up">
+      <span class="feat-icon">🎯</span>
+      <div class="feat-title">50+ Game Tersedia</div>
+      <div class="feat-desc">Dari game mobile populer hingga PC gaming, semua ada di satu platform. Terus diperbarui setiap minggu.</div>
+    </div>
+    <div class="feat-card fade-up">
+      <span class="feat-icon">📞</span>
+      <div class="feat-title">CS 24/7</div>
+      <div class="feat-desc">Tim customer service kami siap membantu 24 jam sehari, 7 hari seminggu via WhatsApp dan Live Chat.</div>
+    </div>
+    <div class="feat-card fade-up">
+      <span class="feat-icon">🎁</span>
+      <div class="feat-title">Promo & Cashback</div>
+      <div class="feat-desc">Dapatkan cashback, bonus diamond, dan hadiah menarik setiap hari. Semakin sering top up, semakin banyak reward!</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="section-head">
+    <div class="section-title">Kata <span>Mereka</span></div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"Udah setahun langganan GalaxyTop buat top up ML. Proses cepet banget, pernah kurang dari 3 detik diamonds-nya masuk!"</div>
+      <div class="testi-user">
+        <div class="testi-avatar" style="background: rgba(108,71,255,0.2);">👦</div>
+        <div>
+          <div class="testi-name">Reza Pratama</div>
+          <div class="testi-meta">Mobile Legends Player • Jakarta</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"Harganya emang paling murah sih dibanding tempat lain. Top up UC PUBG hemat lumayan, udah pake promo cashback lagi!"</div>
+      <div class="testi-user">
+        <div class="testi-avatar" style="background: rgba(56,189,248,0.2);">👧</div>
+        <div>
+          <div class="testi-name">Ayu Wandira</div>
+          <div class="testi-meta">PUBG Mobile Player • Surabaya</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★☆</div>
+      <div class="testi-text">"Gampang banget makenya. Cuma input ID, pilih paket, bayar via OVO — langsung masuk Genshin. Recommended!"</div>
+      <div class="testi-user">
+        <div class="testi-avatar" style="background: rgba(16,185,129,0.2);">🧑</div>
+        <div>
+          <div class="testi-name">Fadhil Nugroho</div>
+          <div class="testi-meta">Genshin Impact Player • Bandung</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq-section">
+  <div class="section-head">
+    <div class="section-title">Pertanyaan <span>Umum</span></div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 0.875rem;">
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.5rem;">
+      <div style="font-weight: 600; color: var(--text); margin-bottom: 0.5rem;">⏱️ Berapa lama proses top up?</div>
+      <div style="font-size: 0.875rem; color: var(--text2); line-height: 1.6;">Rata-rata kurang dari 5 detik setelah pembayaran terverifikasi. Untuk transfer bank bisa 1–5 menit.</div>
+    </div>
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.5rem;">
+      <div style="font-weight: 600; color: var(--text); margin-bottom: 0.5rem;">🔒 Apakah transaksi aman?</div>
+      <div style="font-size: 0.875rem; color: var(--text2); line-height: 1.6;">Ya, 100% aman. Kami menggunakan enkripsi SSL 256-bit dan bermitra dengan Midtrans sebagai payment gateway resmi berlisensi Bank Indonesia.</div>
+    </div>
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.5rem;">
+      <div style="font-weight: 600; color: var(--text); margin-bottom: 0.5rem;">❌ Bagaimana jika top up gagal?</div>
+      <div style="font-size: 0.875rem; color: var(--text2); line-height: 1.6;">Jika top up gagal, uang akan dikembalikan penuh (refund) ke metode pembayaran asalmu dalam 1–3 hari kerja. Hubungi CS kami untuk proses lebih cepat.</div>
+    </div>
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.5rem;">
+      <div style="font-weight: 600; color: var(--text); margin-bottom: 0.5rem;">💳 Metode pembayaran apa saja yang tersedia?</div>
+      <div style="font-size: 0.875rem; color: var(--text2); line-height: 1.6;">18+ metode: E-Wallet (GoPay, OVO, Dana, ShopeePay, dll), Transfer Bank (BCA, Mandiri, BNI, BRI, dll), Virtual Account, Minimarket (Indomaret & Alfamart), QRIS, dan Pulsa Operator.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="nav-logo">Galaxy<span style="-webkit-text-fill-color: var(--gold2); color: var(--gold2);">Top</span></div>
+      <p>Platform top up game terpercaya #1 di Indonesia. Cepat, aman, dan harga terjangkau untuk semua gamer.</p>
+      <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+        <a href="#" style="background: var(--surface); border: 1px solid var(--border); width: 34px; height: 34px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; text-decoration: none; transition: all 0.2s;" onmouseover="this.style.borderColor='var(--accent2)'" onmouseout="this.style.borderColor='var(--border)'">📘</a>
+        <a href="#" style="background: var(--surface); border: 1px solid var(--border); width: 34px; height: 34px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; text-decoration: none; transition: all 0.2s;" onmouseover="this.style.borderColor='var(--accent2)'" onmouseout="this.style.borderColor='var(--border)'">📷</a>
+        <a href="#" style="background: var(--surface); border: 1px solid var(--border); width: 34px; height: 34px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 1rem; text-decoration: none; transition: all 0.2s;" onmouseover="this.style.borderColor='var(--accent2)'" onmouseout="this.style.borderColor='var(--border)'">🐦</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Game Populer</h4>
+      <ul>
+        <li><a href="#">Mobile Legends</a></li>
+        <li><a href="#">Free Fire</a></li>
+        <li><a href="#">PUBG Mobile</a></li>
+        <li><a href="#">Genshin Impact</a></li>
+        <li><a href="#">Valorant</a></li>
+        <li><a href="#">Roblox</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Layanan</h4>
+      <ul>
+        <li><a href="#">Top Up Diamond</a></li>
+        <li><a href="#">Top Up UC</a></li>
+        <li><a href="#">Steam Wallet</a></li>
+        <li><a href="#">Gift Card</a></li>
+        <li><a href="#">Joki Rank</a></li>
+        <li><a href="#">Akun Game</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Bantuan</h4>
+      <ul>
+        <li><a href="#faq-section">FAQ</a></li>
+        <li><a href="#">Syarat & Ketentuan</a></li>
+        <li><a href="#">Kebijakan Privasi</a></li>
+        <li><a href="#cek-pesanan">Cek Pesanan</a></li>
+        <li><a href="#">Hubungi Kami</a></li>
+        <li><a href="#about">Tentang Kami</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 GalaxyTop. Semua hak dilindungi undang-undang. Powered by Midtrans & Xendit.</p>
+    <div class="payment-logos">
+      <img src="assets/payments/gopay.png" alt="GoPay" class="pay-logo-img">
+      <img src="assets/payments/ovo.png" alt="OVO" class="pay-logo-img">
+      <img src="assets/payments/dana.png" alt="Dana" class="pay-logo-img">
+      <img src="assets/payments/bca.png" alt="BCA" class="pay-logo-img">
+      <img src="assets/payments/mandiri.png" alt="Mandiri" class="pay-logo-img">
+      <img src="assets/payments/qris.png" alt="QRIS" class="pay-logo-img">
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-game-icon" id="modal-icon"></div>
+      <div>
+        <div class="modal-game-title" id="modal-title"></div>
+        <div class="modal-game-meta" id="modal-meta"></div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <!-- Steps -->
+      <div class="step-indicator">
+        <div class="step-wrap">
+          <div class="step-dot active" id="step1-dot">1</div>
+          <div class="step-label">ID Game</div>
+        </div>
+        <div class="step-line" id="line-1-2"></div>
+        <div class="step-wrap">
+          <div class="step-dot" id="step2-dot">2</div>
+          <div class="step-label">Pilih Paket</div>
+        </div>
+        <div class="step-line" id="line-2-3"></div>
+        <div class="step-wrap">
+          <div class="step-dot" id="step3-dot">3</div>
+          <div class="step-label">Pembayaran</div>
+        </div>
+        <div class="step-line" id="line-3-4"></div>
+        <div class="step-wrap">
+          <div class="step-dot" id="step4-dot">4</div>
+          <div class="step-label">Konfirmasi</div>
+        </div>
+      </div>
+
+      <!-- Step 1: ID Game -->
+      <div id="step-1">
+        <div id="id-fields"></div>
+        <button class="btn-primary step-next-btn" onclick="goStep(2)">Lanjut ke Pilih Paket →</button>
+      </div>
+
+      <!-- Step 2: Packages -->
+      <div id="step-2" style="display:none;">
+        <div class="pkg-label" id="pkg-label-text"></div>
+        <div class="packages-grid" id="packages-grid"></div>
+        <div class="modal-nav-btns">
+          <button class="btn-ghost modal-back-btn" onclick="goStep(1)">← Kembali</button>
+          <button class="btn-primary modal-next-btn" onclick="goStep(3)">Lanjut ke Bayar →</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Payment -->
+      <div id="step-3" style="display:none;">
+        <div class="pay-title">Pilih Metode Pembayaran</div>
+        <div class="pay-groups pay-groups-styled" id="pay-groups-modal"></div>
+
+        <div class="promo-section">
+          <div class="promo-section-label">🏷️ Punya kode promo?</div>
+          <div class="promo-row">
+            <input class="promo-input" placeholder="Masukkan kode promo..." id="promo-input" />
+            <button class="promo-btn" onclick="applyPromo()">Pakai</button>
+          </div>
+        </div>
+
+        <div class="order-summary" id="order-summary"></div>
+
+        <div class="modal-nav-btns">
+          <button class="btn-ghost modal-back-btn" onclick="goStep(2)">← Kembali</button>
+          <button class="btn-primary modal-next-btn" onclick="goStep(4)">Konfirmasi →</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Confirm -->
+      <div id="step-4" style="display:none;">
+        <div class="order-summary" id="order-confirm"></div>
+        <div class="form-group">
+          <label class="form-label">Email untuk notifikasi (opsional)</label>
+          <input class="form-input" placeholder="email@kamu.com" type="email" id="email-input" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Nomor WhatsApp (opsional)</label>
+          <input class="form-input" placeholder="08xxxxxxxxxx" id="wa-input" />
+        </div>
+        <div style="font-size: 0.78rem; color: var(--text3); margin-bottom: 1rem; line-height: 1.6;">
+          Dengan melanjutkan, kamu menyetujui <a href="#" style="color: var(--accent2);">Syarat & Ketentuan</a> GalaxyTop. Transaksi diproses aman oleh Midtrans.
+        </div>
+        <div class="modal-nav-btns">
+          <button class="btn-ghost modal-back-btn" onclick="goStep(3)">← Kembali</button>
+          <button class="btn-pay modal-pay-btn" onclick="processPayment()">🔒 Bayar Sekarang</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SUCCESS -->
+<div class="success-overlay" id="success-overlay">
+  <div class="success-box">
+    <span class="success-icon">✅</span>
+    <div class="success-title">Pesanan Berhasil!</div>
+    <div class="success-msg">Top up kamu sedang diproses. Diamond/item akan masuk ke akun game kamu dalam beberapa detik. Cek email/WhatsApp untuk notifikasi.</div>
+    <button class="btn-primary" style="width: 100%; padding: 0.875rem;" onclick="closeSuccess()">Kembali ke Beranda</button>
+  </div>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<nav class="bottom-nav">
+  <a href="#" class="bottom-nav-item active">
+    <span class="bottom-nav-icon">🏠</span>
+    <span class="bottom-nav-label">Beranda</span>
+  </a>
+  <a href="#games" class="bottom-nav-item">
+    <span class="bottom-nav-icon">🎮</span>
+    <span class="bottom-nav-label">Games</span>
+  </a>
+  <a href="#promo" class="bottom-nav-item">
+    <span class="bottom-nav-icon">🎁</span>
+    <span class="bottom-nav-label">Promo</span>
+  </a>
+  <a href="#payment" class="bottom-nav-item">
+    <span class="bottom-nav-icon">💳</span>
+    <span class="bottom-nav-label">Bayar</span>
+  </a>
+  <button class="bottom-nav-item" onclick="openSidebar()">
+    <span class="bottom-nav-icon">☰</span>
+    <span class="bottom-nav-label">Menu</span>
+  </button>
+</nav>
+
+<script src="script.js" defer></script>
+</body>
+</html>
